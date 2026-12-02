@@ -17,6 +17,8 @@ License can be read in [LICENSE](https://github.com/ntj125app/flutter-cli/blob/l
 
 # UPDATE
 
+[2 December 2026] - Updated Repo Commit, now ships Flutter 3.50.1 / Dart 3.14.0 / JDK 21 / Android SDK 36 (build-tools 37.0.0, cmake 4.1.2) + NDK 28.2 on Ubuntu 26.04 (resolute)
+
 [11 November 2026] - Updated Repo Commit, now ships Flutter 3.47.9 / Dart 3.13.7 / JDK 21 / Android SDK 36 (build-tools 37.0.0, cmake 4.1.2) + NDK 28.2
 
 [25 October 2026] - Updated Repo Commit, now ships Flutter 3.47.8 / Dart 3.13.7 / JDK 21 / Android SDK 36 (build-tools 37.0.0, cmake 4.1.2) + NDK 28.2
