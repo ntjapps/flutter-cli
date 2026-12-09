@@ -14,7 +14,7 @@
 # Not covered by these pins: apt packages, `flutter precache` engine artifacts and
 # `sdkmanager` packages (the latter two are fetched over HTTPS and verified by
 # their own tools).
-FROM ubuntu:resolute@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db
+FROM ubuntu:resolute@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 
 ENV PATH="/usr/local/flutter-cli/flutter/bin:/usr/local/android-cli/cmdline-tools/bin:/usr/local/android-cli/platform-tools:${PATH}"
 ENV FLUTTER_GIT_URL="https://github.com/flutter/flutter.git"
