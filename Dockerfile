@@ -14,7 +14,7 @@
 # Not covered by these pins: apt packages, `flutter precache` engine artifacts and
 # `sdkmanager` packages (the latter two are fetched over HTTPS and verified by
 # their own tools).
-FROM ubuntu:resolute@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db
+FROM ubuntu:resolute@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 
 ENV PATH="/usr/local/flutter-cli/flutter/bin:/usr/local/android-cli/cmdline-tools/bin:/usr/local/android-cli/platform-tools:${PATH}"
 ENV FLUTTER_GIT_URL="https://github.com/flutter/flutter.git"
@@ -23,10 +23,10 @@ ENV ANDROID_SDK_ROOT=/usr/local/android-cli
 ENV PUB_CACHE=/opt/pub-cache
 ENV GRADLE_USER_HOME=/opt/gradle
 
-ARG FLUTTER_VERSION=3.50.1
-ARG FLUTTER_SHA256=4ad17fc8462fbcef2ba19ff4a78c0a16b7147fde1add8578e267ea62cdb92678
-ARG ANDROID_CMDLINE_TOOLS_BUILD=16111833
-ARG ANDROID_CMDLINE_TOOLS_SHA256=0877a1d048fe4a24efe2eff536ca4223f7adeb58648bb81909d33c446918cfa8
+ARG FLUTTER_VERSION=3.50.3
+ARG FLUTTER_SHA256=2e33e549e2dc61593bad95296ca55da2bae072c2d84e9c010d80a982037364ce
+ARG ANDROID_CMDLINE_TOOLS_BUILD=17093898
+ARG ANDROID_CMDLINE_TOOLS_SHA256=c71a5ad028f8cd0ed744b0876beb0007f93d082a7ba3e215685bb2b6420da9d3
 
 # Install Flutter Dependencies
 RUN apt update && apt upgrade -y && apt autoremove -y && \
